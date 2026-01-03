@@ -1,0 +1,5 @@
+id,title,job_type,description
+1,バックエンドエンジニア,Webエンジニア,API開発やDB設計を担当。PythonとDjangoを使用。
+2,サーバーサイド開発,アプリケーションエンジニア,Webサービスのバックエンド開発。PythonでREST APIを実装。
+3,フロントエンドエンジニア,Webエンジニア,Reactを用いたUI開発。画面設計を担当。
+4,データエンジニア,データ系,ETL構築やデータパイプライン設計。PythonとSQLを使用。
